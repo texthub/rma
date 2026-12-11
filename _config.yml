@@ -1,0 +1,44 @@
+title: xgitslate
+description: Minimalist, high-contrast GitHub Pages publishing theme for structured Markdown repositories.
+author: Sven
+branch: main
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+
+# Default Layout Assignment for all Markdown files without Frontmatter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# UI Strings (Customizable per repository)
+ui:
+  search_placeholder: "Texte oder #tags suchen... (/)"
+  toc_title: "Inhaltsverzeichnis"
+  prev_label: "Zurück"
+  next_label: "Weiter"
+  clear_filter: "Filter zurücksetzen"
+  export_trigger: "Zitieren & Export"
+  print_label: "Drucken / PDF speichern"
+  raw_md_label: "Markdown-Quelle (.md)"
+  citation_label: "Zitiervorschlag"
+  bibtex_label: "BibTeX"
+  copy_label: "Kopieren"
+  copied_label: "Kopiert ✓"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - "*.gemspec"
