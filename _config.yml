@@ -1,7 +1,8 @@
 title: Religiöser Machtanspruch
 description: Arbeitstete zu Zuschreibung Dämonisierung und Befreiungsdienst
 author: Jonas Schneider
-branch: main
+lang: de
+tts_enabled: true
 
 markdown: kramdown
 kramdown:
@@ -35,6 +36,13 @@ ui:
   bibtex_label: "BibTeX"
   copy_label: "Kopieren"
   copied_label: "Kopiert ✓"
+  tts_trigger: "Vorlesen"
+  tts_play: "Abspielen"
+  tts_pause: "Pause"
+  tts_stop: "Stopp"
+  tts_voice: "Stimme"
+  tts_rate: "Tempo"
+  tts_pitch: "Stimmhöhe"
 
 exclude:
   - Gemfile
