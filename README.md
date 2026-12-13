@@ -1,3 +1,6 @@
-gitslate Theme for texthub Pages.
+README rma
 
-2026-12-08 21:54 
+Religiöser Machtanspruch
+Arbeitstexte zu Zuschreibung, Dämonisierung und Befreiungsdienst
+
+2026-12-11 10:58
