@@ -1,31 +1,33 @@
-<!-- menu: Overview -->
-# xgitslate: A Distraction-Free Publishing Engine for Pure Markdown
+# **Religiöser Machtanspruch**
 
-**xgitslate** transforms a standard GitHub repository into a structured, fast, and reader-centric publication system without requiring rigid YAML headers or complex build pipelines.
+*Arbeitstexte zu Zuschreibung, Dämonisierung und Befreiungsdienst*
 
-## Core Philosophy
+Diese Textsammlung untersucht, wie Zuschreibung, Dämonisierung und Befreiungsdienst in neocharismatischen Strömungen wirken, besonders im Umfeld der New Apostolic Reformation (NAR). Sie beschreibt Deutungen und Praktiken des geistlichen Kampfes sowie deren soziale und seelische Folgen.
 
-Most static site generators force writers to wrap their thoughts in configuration blocks before writing a single sentence. In **xgitslate**, plain Markdown files remain the single source of truth. Drop a file into a directory, push it to GitHub, and GitHub Pages renders it into an editorial reading environment.
+## **Gegenstand**
 
-> Simplicity in the source format guarantees longevity. A text written today should remain readable in fifty years without specialized software.
+Ein wiederkehrendes Muster ist die Zuschreibung: Eine Person erhält von außen eine Deutung, die weder ihrem Handeln noch ihrem Selbstverständnis entspringt und dennoch an ihr haftet. Die Dämonisierung ist eine religiöse Ausprägung davon, indem sie einen Menschen als von bösen Mächten bestimmt einordnet, während der Befreiungsdienst jene Praxis bezeichnet, die auf dieser Deutung aufbaut.
 
-## Key Capabilities
+Im Hintergrund wirkt ein religiöser Machtanspruch: der Anspruch, unter Berufung auf das Heilige über Deutung, Gewissen, Beziehungen und Lebensführung anderer Menschen zu verfügen. In Teilen der NAR zeigt er sich im Dominionismus, nach dem Christen die Gesellschaft bestimmen sollen.
 
-* **Zero-Frontmatter Parsing:** Page titles are derived automatically from the primary `H1` heading, while tags and timestamps placed at the end of a document are extracted into interactive metadata controls.
-* **Directory-Driven Taxonomy:** Subdirectories automatically become collapsible sections in the sidebar, keeping multi-topic repositories organized.
-* **Compact Navigation Labels:** Menu items are generated from clean filenames (stripping numerical sorting prefixes like `01-`), while hovering reveals the full essay title.
-* **Client-Side Search & Tag Filtering:** Press `/` anywhere to search across titles, full text, and tags without any external backend.
+## **Perspektive**
 
-## Keyboard Shortcuts
+Die Texte nehmen eine sozial- und gesellschaftspsychologische Perspektive ein und knüpfen an Religionssoziologie, Religionswissenschaft und Psychologie an. Sie beschreiben ein Muster in idealtypischer Form und fassen es in Arbeitsbegriffen, die sich an weiterem Material prüfen lassen und offen für Präzisierung bleiben. Damit halten die Einordnungen einen frühen Arbeitsstand als vorläufige Näherung fest und richten sich an Fachpersonen wie Interessierte.
 
-| Key | Action |
-| :--- | :--- |
+## **Aufbau**
 
-| `/` | Focus the sidebar search bar |
-| `←` / `→` | Navigate to the previous or next document |
-| `Esc` | Exit search input |
+Die Beiträge gliedern sich in drei Themenbereiche sowie ein abschließendes Glossar: **Grundlagen** klären die zentralen Begriffe, das religiöse Feld und den religiösen Machtanspruch; **Muster** zeigen, wie ein Verdacht wirkt, wie das Vorgehen verdeckt abläuft, wie sich die Zuschreibung selbst bestätigt und wie sie sich von Nachbarphänomenen abgrenzen lässt; **Wirkungen** behandeln den Zusammenbruch der Lebenswelt, verdeckte Traumatisierung und den Verlust der Sprechfähigkeit. Jeder Beitrag lässt sich eigenständig lesen, entfaltet seinen Zusammenhang jedoch am besten in der vorgesehenen Reihenfolge.
 
+## **Hinweise**
 
-tags: xgitslate architecture markdown github-pages
+Diese Textsammlung wird fortlaufend erweitert, und die einzelnen Beiträge erscheinen unter einem Pseudonym.
 
-2026-12-08 21:33
+–
+
+Tags: index religion machtanspruch nar
+
+2026-12-13
+
+menu: Start
+
+order: 1
