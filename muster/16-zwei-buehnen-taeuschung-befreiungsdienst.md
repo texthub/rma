@@ -22,7 +22,7 @@ Auf der Vorderbühne gestaltet sich der Umgang mit der betroffenen Person betont
 
 ## **Die Hinterbühne**
 
-Auf der Hinterbühne stimmt sich das Ensemble untereinander ab und pflegt jene Erzählung, nach der die betroffene Person von einer bösen Macht bestimmt sei. Alltägliche Ereignisse und Reaktionen werden im Licht dieser Deutung gelesen und als weitere Belege verbucht. Zugleich werden im Hintergrund Umstände so beeinflusst oder organisiert, dass die Deutung ihre Wirkung entfaltet. Erzählung und Geschehen verschränken sich auf diese Weise zu einem geschlossenen Kreislauf: Die Reaktionen auf das verborgene Vorgehen fließen als scheinbare Bestätigung in die Deutung zurück, woraufhin die Eingriffe weiter verstärkt werden – ein Mechanismus, den der Text *Rückkopplung und Gewissensentlastung: Warum sich die Zuschreibung bei Dämonisierung und Befreiungsdienst selbst bestätigt* eingehend nachzeichnet.
+Auf der Hinterbühne stimmt sich das Ensemble untereinander ab und pflegt jene Erzählung, nach der die betroffene Person von einer bösen Macht bestimmt sei. Alltägliche Ereignisse und Reaktionen werden im Licht dieser Deutung gelesen und als weitere Belege verbucht. Zugleich werden im Hintergrund Umstände so beeinflusst oder organisiert, dass die Deutung ihre Wirkung entfaltet. Erzählung und Geschehen verschränken sich auf diese Weise zu einem geschlossenen Kreislauf: Die Reaktionen auf das verborgene Vorgehen fließen als scheinbare Bestätigung in die Deutung zurück, woraufhin die Eingriffe weiter verstärkt werden – ein Mechanismus, den der Text *Rückkopplung und Gewissensentlastung: Warum sich die Zuschreibung bei Dämonisierung und Befreiungsdienst selbst bestätigt* eingehend nachzeichnet. Wie auf der Hinterbühne konkret inszeniert, über Rollen hinweg gehandelt und mit Störungen der Fassade umgegangen wird, untersucht der Beitrag *Inszenierung auf der Hinterbühne: Wie verdecktes Vorgehen im geistlichen Kampf arbeitet*.
 
 ## **Weitere Publika**
 
@@ -73,7 +73,7 @@ Das Bühnenmodell macht den Aufbau eines verdeckten Vorgehens sichtbar: nach au�
 
 Tags: zweibühnen goffman täuschung befreiungsdienst inszenierung verdecktesvorgehen
 
-2026-12-13
+2026-12-14
 
 menu: Zwei Bühnen
 
