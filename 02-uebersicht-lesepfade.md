@@ -22,7 +22,7 @@ Die Grundlagen klären Ausgangslage, Begriffsbildung, das religiöse Feld und de
 
 ### **Muster**
 
-Die Muster zeigen, wie Zuschreibungen im Alltag wirken, wie verdecktes Vorgehen und zwei Bühnen ineinandergreifen, wie sich Deutungen über Rückkopplung und Gewissensentlastung selbst bestätigen, wie sich das Geschehen von Nachbarphänomenen abgrenzen lässt und wie Vorverurteilung, *shunning* sowie verdeckte Schwellen zusammenspielen.
+Die Muster zeigen, wie Zuschreibungen im Alltag wirken, wie verdecktes Vorgehen und zwei Bühnen ineinandergreifen, wie auf der Hinterbühne inszeniert, gerahmt und über Rollen hinweg gehandelt wird, wie Anlässe aktiv erzeugt, umgeschrieben und in eine Täter-Opfer-Umkehr überführt werden, wie sich Deutungen über Rückkopplung und Gewissensentlastung selbst bestätigen, wie sich das Geschehen von Nachbarphänomenen abgrenzen lässt und wie Vorverurteilung, *shunning* sowie verdeckte Schwellen zusammenspielen.
 
 ### **Wirkungen**
 
@@ -40,7 +40,7 @@ Du kannst dieses Dokument jederzeit als Zwischenstation nutzen, um zwischen den 
 
 Tags: übersicht lesepfade index grundlagen muster wirkungen glossar
 
-2026-12-13
+2026-12-14
 
 menu: Übersicht
 
