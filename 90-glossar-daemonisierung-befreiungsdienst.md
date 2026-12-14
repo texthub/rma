@@ -98,6 +98,10 @@ Eine Gestalt des römischen Rechts, die außerhalb der rechtlichen wie der sakra
 
 Weiterlesen: [Wikipedia: Homo sacer](https://de.wikipedia.org/wiki/Homo_sacer)
 
+## **Hinterbühne**
+
+Der für die betroffene Person verschlossene Raum hinter der zugewandten Fassade, in dem Beteiligte Informationen auswerten, Erzählungen abstimmen und Schritte im Sinne eines geistlichen Kampfes vorbereiten. Der Begriff knüpft an Erving Goffmans Unterscheidung von Vorder- und Hinterbühne an.
+
 ## **Hurting to Help (schaden, um zu helfen)**
 
 Ein Vorgehen, das einem Menschen in der festen Überzeugung schadet, ihm damit zu helfen. Aus Sicht der Handelnden gilt der Eingriff allein dem vermeintlichen Dämon, während die gesundheitlichen und sozialen Folgen der Mensch trägt.
@@ -117,6 +121,10 @@ Weiterlesen: [Wikipedia: New Apostolic Reformation](https://en.wikipedia.org/wik
 ## **Religiöser Machtanspruch**
 
 Der Anspruch, unter Berufung auf das Heilige über Deutung, Gewissen, Beziehungen und Lebensführung anderer Menschen zu verfügen. Er verleiht der Zuschreibung Gewicht und zeigt sich in Teilen der New Apostolic Reformation als Dominionismus.
+
+## **Rollenüberlagerung**
+
+Das Zusammenfallen verschiedener sozialer, beratender, gemeindlicher oder institutioneller Rollen in einer Person. Sie ermöglicht es, vertrauliche Informationen aus einem Zusammenhang in andere Bereiche zu übertragen und dort wirksam werden zu lassen, während die eigentliche Urheberschaft verborgen bleibt.
 
 ## **Rückkopplung**
 
@@ -157,6 +165,12 @@ Weiterlesen: [Wikipedia: Stigmatisierung](https://de.wikipedia.org/wiki/Stigmati
 Ein einzelner Mensch, dem eine Gemeinschaft auflädt, was sie belastet oder beunruhigt. Indem sich viele gegen ihn zusammenschließen, entstehen Entlastung und Zusammenhalt, während die Beteiligten an die Schuld des Ausgesonderten glauben. Analysiert hat diesen Mechanismus der Kulturtheoretiker René Girard.
 
 Weiterlesen: [Wikipedia: Sündenbock](https://de.wikipedia.org/wiki/S%C3%BCndenbock)
+
+## **Täter-Opfer-Umkehr (DARVO)**
+
+Ein Abwehrmuster, bei dem Handelnde eigene Eingriffe leugnen, die betroffene Person bei Gegenwehr oder Nachfragen angreifen oder diskreditieren und die Rollen von Täter und Opfer umkehren. Geprägt hat den Begriff *DARVO* (*Deny, Attack, and Reverse Victim and Offender*) die Psychologin Jennifer Freyd.
+
+Weiterlesen: [Jennifer Freyd: What is DARVO?](https://dynamic.uoregon.edu/jjf/defineDARVO.html) (englisch)
 
 ## **Trauma**
 
@@ -220,7 +234,7 @@ Eine Handlungsstruktur, bei der der Umgang mit der betroffenen Person auf einer 
 
 Tags: glossar nar dämonisierung befreiungsdienst
 
-2026-12-13
+2026-12-14
 
 menu: Glossar
 
