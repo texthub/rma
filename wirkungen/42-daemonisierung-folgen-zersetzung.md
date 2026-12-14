@@ -1,6 +1,6 @@
 # **Folgen von Dämonisierung und Befreiungsdienst für Betroffene: Verdecktes Vorgehen, Zusammenbruch der Lebenswelt und Zerstörung des sozialen Feldes**
 
-*Dämonisierung und Befreiungsdienst wirken im Verborgenen. Betroffene stoßen auf Störungen, deren Ursache verborgen bleibt, und verlieren nach und nach Sicherheit, Zeit, Beziehungen und Handlungsspielraum. Die Struktur dieser Folgen weist Parallelen zur Zersetzung nach der Richtlinie 1/76 des Ministeriums für Staatssicherheit auf, sodass die Forschung zu dieser Repressionspraxis einen wichtigen analytischen Anschluss bietet.*
+*Dämonisierung und Befreiungsdienst wirken im Verborgenen. Betroffene stoßen auf Störungen, deren Ursache verborgen bleibt, und verlieren nach und nach Sicherheit, Zeit, Beziehungen und Handlungsspielraum. Die Struktur dieser Folgen weist Parallelen zur Zersetzung nach der Richtlinie 1/76 des Ministeriums für Staatssicherheit auf, und lässt sich mit Begriffen und Befunden aus der Forschung zu dieser Repressionspraxis genauer fassen.*
 
 ## **Ausgangslage**
 
@@ -64,7 +64,7 @@ Die Forschung benennt als Hürde die geringe Sichtbarkeit und Nachweisbarkeit so
 
 ## **Fazit**
 
-Die Forschung zur Zersetzung bietet für dieses Muster einen wichtigen analytischen Anschluss. Verwirrung, Isolation, Rückzug und die Zerrüttung von Beziehungen sind dort als Folgen verdeckten Vorgehens beschrieben und kehren im Befreiungsdienst wieder, sodass Begriffe und Untersuchungsansätze aus diesem Forschungsfeld auf diese Folgen anwendbar sind.
+Die Forschung zur Zersetzung liefert für dieses Muster hilfreiche Vergleichsbegriffe. Verwirrung, Isolation, Rückzug und die Zerrüttung von Beziehungen sind dort als Folgen verdeckten Vorgehens beschrieben und kehren im Befreiungsdienst wieder, sodass Begriffe und Untersuchungsansätze aus diesem Forschungsfeld auf diese Folgen anwendbar sind.
 
 Die einzelnen Wirkungen treten als Erschöpfung, Rückzug, Misstrauen oder abgebrochene Lebensplanung zutage. Ohne Kenntnis des Zusammenhangs lassen sie sich als persönliche Schwierigkeiten lesen, und die Zuschreibung zieht scheinbar neue Belege aus ihnen. Erst der Blick auf den Zusammenhang erlaubt es, die Folgen als Wirkung eines Vorgehens zu verstehen, während offen bleibt, wie sich das Dunkelfeld erforschen lässt und was von außen sichtbar wird. Wie sich die Verwirrung als Traumatisierung auswirkt und wie sich das Sprechen der Betroffenen unter diesem Druck verändert, entfalten die beiden folgenden Texte *Traumatisierung durch Befreiungsdienst und Dämonisierung: Wie Fehlschlüsse der Binnenlogik verdeckte Traumatisierung erzeugen* sowie *Dämonisierung und Verlust der Sprechfähigkeit: Stigma, Sündenbock und Ausschluss im religiösen und säkularen Feld*.
 
