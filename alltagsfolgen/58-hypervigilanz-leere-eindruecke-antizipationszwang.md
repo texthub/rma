@@ -1,16 +1,16 @@
 # **Hypervigilanz, leere Eindrücke und Antizipationszwang: Wie verdeckte Störungen die Wahrnehmung im Alltag beanspruchen**
 
-*Feinkörnige Eingriffe und Umordnungen im Umfeld erzeugen oft ein deutliches Gespür dafür, dass etwas nicht stimmt, bieten jedoch keinen greifbaren Anker. Ständige Wachsamkeit, Antizipationszwang und das Suchen nach Halt binden über die Zeit Aufmerksamkeit und Zeit, bis die anhaltende Anspannung das Alltagsleben stark einengt.*
+*Feinkörnige Eingriffe und Umordnungen im Umfeld erzeugen oft ein deutliches Gespür dafür, dass etwas nicht stimmt, bieten jedoch keinen greifbaren Anker. Ständige Wachsamkeit, Antizipationszwang und das Suchen nach Halt binden Aufmerksamkeit und Kraft, bis die anhaltende Anspannung das Alltagsleben stark einengt.*
 
 # **Ausgangslage**
 
-Die bisherigen Beiträge zu den Wirkungen untersuchen, wie Lebenswelten und soziale Felder unter verdecktem Vorgehen Schaden nehmen, wie Fehlschlüsse der Binnenlogik Traumatisierung begünstigen und wie Zuschreibungen die Sprechfähigkeit beeinträchtigen. In diesem Zusammenhang bleibt häufig ein Aspekt im Hintergrund, der unmittelbar im täglichen Vollzug entsteht: das Gespür für anhaltende Verschiebungen bei gleichzeitigem Fehlen eines festen Bezugspunkts.
+Die bisherigen Beiträge zu den Wirkungen untersuchen, wie Lebenswelten und soziale Felder unter verdecktem Vorgehen Schaden nehmen, wie Fehlschlüsse der Binnenlogik Traumatisierung begünstigen und wie Zuschreibungen die Sprechfähigkeit beeinträchtigen. In diesem Zusammenhang bleibt häufig ein Aspekt im Hintergrund, der unmittelbar im Alltag entsteht: das Gespür für anhaltende Verschiebungen bei gleichzeitigem Fehlen eines festen Bezugspunkts.
 
 Dieser Beitrag betrachtet diese innere Seite der Wirkung: kleinteilige Reibungen unterhalb der Schwelle, unverankerte Eindrücke, Hypervigilanz und Antizipationszwang sowie die schleichende Bindung von Zeit und kognitiver Kapazität.
 
 # **Feinkörnige Störungen unterhalb der Schwelle**
 
-Im Alltag zeigen sich dabei selten einzelne, klar abgegrenzte Ereignisse, sondern viele kleine Unstimmigkeiten: veränderte Absprachen, verschobene Kontakte, widersprüchliche Hinweise, Erzählungen oder irritierende Reaktionen im Umfeld. Solche Einsprengsel bleiben oft so feinkörnig und kleinteilig, dass sie unterhalb der unmittelbaren Sichtbarkeit und unterhalb klarer Nachweisbarkeiten liegen.
+Im Alltag zeigen sich dabei selten einzelne, klar abgegrenzte Ereignisse, sondern viele kleine Unstimmigkeiten: veränderte Absprachen, verschobene Kontakte, widersprüchliche Hinweise, Erzählungen oder irritierende Reaktionen im Umfeld. Solche Einsprengsel bleiben oft so feinkörnig und kleinteilig, dass sie unterhalb der unmittelbaren Sichtbarkeit und unterhalb klarer Nachweisbarkeit liegen.
 
 Durch diese Kleinteiligkeit entsteht ein Ungleichgewicht zwischen dem Gesamteindruck und den einzelnen Anhaltspunkten. Ein einzelnes Vorkommnis wirkt für sich genommen unscheinbar oder mehrdeutig, während sich wiederkehrende Verschiebungen als spürbare Unruhe summieren. Da der äußere Zusammenhang verborgen bleibt, fehlt ein eindeutiger Ausgangspunkt, an dem sich das Erleben festmachen lässt.
 
