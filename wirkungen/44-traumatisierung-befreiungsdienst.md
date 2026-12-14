@@ -80,7 +80,7 @@ Versucht ein Mensch später, das Geschehen zu ordnen, entsteht eine erhebliche A
 
 ## **Rückkopplung und Unsichtbarkeit**
 
-Die Folgen des Vorgehens fließen fortlaufend in die Deutung der Handelnden zurück. Erschöpfung, Rückzug und Verunsicherung gelten als Beleg dafür, dass der Dämon wirkt, woraufhin die Eingriffe weiter verstärkt werden, wie der Text *Rückkopplung und Gewissensentlastung: Warum sich die Zuschreibung bei Dämonisierung und Befreiungsdienst selbst bestätigt* eingehend nachzeichnet.
+Die Folgen des Vorgehens fließen fortlaufend in die Deutung der Handelnden zurück. Erschöpfung, Rückzug und Verunsicherung gelten als Beleg dafür, dass der Dämon wirkt, woraufhin die Eingriffe weiter verstärkt werden, wie der Text *Rückkopplung und Gewissensentlastung: Warum sich die Zuschreibung bei Dämonisierung und Befreiungsdienst selbst bestätigt* darstellt.
 
 Für die Traumatisierung hat diese Rückkopplung eine besondere Konsequenz. Nach außen sichtbar bleibt meist nur das letzte Glied der Kette – etwa Rückzug, Gereiztheit oder gesundheitliche Erschöpfung –, sodass die betroffene Person selbst als das Problem erscheint und Folgen von Folgen als persönliche Eigenschaft gelesen werden. Im Umfeld und in Institutionen entsteht daraus eine Erzählung, die in die Sprache seelischer Störungen wechselt und dort ohne erkennbaren religiösen Ursprung weiterwirkt. Selbst gut gemeinte Hilfe kann die Überschreibung unbeabsichtigt fortsetzen, wenn sie die Zuschreibung als objektiven Befund übernimmt.
 
