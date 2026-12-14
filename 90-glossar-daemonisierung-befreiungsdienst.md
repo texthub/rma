@@ -122,6 +122,12 @@ Die vertraute Alltagsordnung mit ihren Orten, Dingen und Abläufen sowie jene Ve
 
 Weiterlesen: [Wikipedia: Lebenswelt](https://de.wikipedia.org/wiki/Lebenswelt)
 
+## **Looping Effect (Rückwirkung von Klassifikationen)**
+
+Ein Vorgang, bei dem soziale oder fachliche Einordnungen auf die so eingeordneten Menschen zurückwirken und deren Selbstverständnis, Gewohnheiten und Verhalten verändern, sodass die Zuschreibung in der gelebten Wirklichkeit verankert wird. Geprägt hat den Begriff der Wissenschaftsphilosoph Ian Hacking.
+
+Weiterlesen: [Wikipedia: Ian Hacking](https://de.wikipedia.org/wiki/Ian_Hacking)
+
 ## **New Apostolic Reformation (NAR)**
 
 Lose verbundene charismatische Netzwerke ohne formale Mitgliedschaft, in denen führende Personen als Apostel und Propheten auftreten. Solche Netzwerke haben sich auch im deutschsprachigen Raum herausgebildet.
