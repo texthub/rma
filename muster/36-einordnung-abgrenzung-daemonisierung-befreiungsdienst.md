@@ -21,7 +21,7 @@ Die Deutung und die Rückkopplung tragen die Einordnung im Kern, während das ve
 
 ## **Verstärker**
 
-Mehrere Begleitmerkmale stützen die Einordnung zusätzlich, ohne sie allein zu tragen. Dazu zählen die gedankliche Spaltung eines Menschen in eine eigentliche Person und eine zu bekämpfende Besetzung, eine Sprache des geistlichen Krieges, ein Auftragsrahmen, der das Handeln zur Lebensbestimmung der Beteiligten macht, sowie die Geheimhaltung des Vorgehens. Ebenso gehören dazu ein Urteil, das bereits vor einem Gespräch mit der Person feststeht, und vorgegebene Kontaktanlässe, die nicht zum tatsächlichen Handeln passen. Wie eine solche Vorab-Festlegung in soziale Ausgrenzung (*shunning*), das Erzeugen von Anlässen und ein Vorgehen unterhalb sichtbarer oder rechtlicher Schwellen übergeht, entfaltet der Text *Vorverurteilung, Shunning und verdeckte Schwellen: Wie feste Zuschreibungen im Befreiungsdienst wirken*.
+Mehrere Begleitmerkmale stützen die Einordnung zusätzlich, ohne sie allein zu tragen. Dazu zählen die gedankliche Spaltung eines Menschen in eine eigentliche Person und eine zu bekämpfende Besetzung, eine Sprache des geistlichen Krieges, ein Auftragsrahmen, der das Handeln zur Lebensbestimmung der Beteiligten macht, sowie die Geheimhaltung des Vorgehens. Ebenso gehören dazu ein Urteil, das bereits vor einem Gespräch mit der Person feststeht, und vorgeschobene Kontaktanlässe, die nicht zum tatsächlichen Handeln passen. Wie eine solche Vorab-Festlegung in soziale Ausgrenzung (*shunning*), das Erzeugen von Anlässen und ein Vorgehen unterhalb sichtbarer oder rechtlicher Schwellen übergeht, entfaltet der Text *Vorverurteilung, Shunning und verdeckte Schwellen: Wie feste Zuschreibungen im Befreiungsdienst wirken*.
 
 ## **Gegenindikatoren**
 
