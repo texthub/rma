@@ -10,7 +10,7 @@ In diesem Handlungsfeld greifen mehrere Vorgänge ineinander: eine Deutung, die 
 
 ## **Wie der selbstverstärkende Kreislauf arbeitet**
 
-Dieser Vorgang lässt sich als fünfstufige Abfolge beschreiben. Am Anfang steht die Zuschreibung, durch die Handelnde einen Menschen als von einer bösen Macht bestimmt einordnen. Daraus erwächst ein gezieltes Vorgehen – im Befreiungsdienst durch Gebet und Befehl, im Alltag durch anhaltende Beobachtung, Gespräche hinter dem Rücken der Person sowie Eingriffe in ihre Pläne, ihre Zeit und ihre sozialen Beziehungen. Die betroffene Person reagiert auf diesen Druck mit Anspannung, Gegenwehr, Rückzug, Erschöpfung, Rechtfertigungen, Schweigen oder schließlicher Anpassung. Die Handelnden lesen jede dieser Reaktionen im Licht ihrer Vorannahme als Bestätigung, was ihre Überzeugung weiter festigt und zu noch intensiverem Handeln führt.
+Dieser Vorgang lässt sich als fünfstufige Abfolge beschreiben. Am Anfang steht die Zuschreibung, durch die Handelnde einen Menschen als von einer bösen Macht bestimmt einordnen. Daraus erwächst ein gezieltes Vorgehen – im Befreiungsdienst durch Gebet und Befehl, im Alltag durch anhaltende Beobachtung, Gespräche hinter dem Rücken der Person sowie Eingriffe in ihre Pläne, ihre Zeit und ihre sozialen Beziehungen. Die betroffene Person reagiert auf diesen Druck mit Anspannung, Gegenwehr, Rückzug, Erschöpfung, Rechtfertigungen, Schweigen oder schließlicher Anpassung. Die Handelnden lesen jede dieser Reaktionen im Licht ihrer Vorannahme als Bestätigung, was ihre Überzeugung weiter festigt und zu noch intensiverem Handeln führt. Wie diese verdeckten Eingriffe über Rollenüberlagerung, arrangierte Anlässe und Fassadentaktik im Hintergrund vorbereitet werden, beschreibt der Beitrag *Inszenierung auf der Hinterbühne: Wie verdecktes Vorgehen im geistlichen Kampf arbeitet*. Wie Anlässe darüber hinaus aktiv hergestellt, umgeschrieben und bei Gegenwehr in eine Täter-Opfer-Umkehr überführt werden, untersucht der Beitrag *Erzeugte Störungen und Täter-Opfer-Umkehr: Wie Anlässe im verdeckten Befreiungsdienst hergestellt und umgeschrieben werden*.
 
 Analytisch betrachtet handelt es sich um eine selbstverstärkende Rückkopplung, bei der die Wirkung des eigenen Handelns als vermeintlicher Beweis in die Deutung zurückfließt. Die Reaktionen der betroffenen Person entstehen zu einem wesentlichen Teil erst durch die verdeckten Eingriffe selbst, werden von den Beteiligten jedoch als unmittelbare Äußerung einer bösen Macht gelesen. Die Sozialwissenschaft beschreibt diese Struktur nach Robert K. Merton als selbsterfüllende Prophezeiung: Eine von außen herangetragene Erwartung bringt genau jenes Verhalten hervor, das sie im Nachhinein zu bestätigen scheint.
 
@@ -72,7 +72,7 @@ Bei Dämonisierung und Befreiungsdienst bestätigt sich die Zuschreibung fortlau
 
 Tags: rückkopplung gewissensentlastung zuschreibung dämonisierung befreiungsdienst moraldisengagement
 
-2026-12-13
+2026-12-14
 
 menu: Rückkopplung
 
