@@ -4,13 +4,13 @@
 
 ## **Wozu dieses Dokument dient**
 
-Der Starttext benennt Gegenstand, Haltung und Rahmen dieser Textsammlung. Darauf aufbauend ordnet diese Übersicht die einzelnen Beiträge den drei Themenbereichen und dem Glossar zu, damit du gezielt einsteigen, einzelne Fäden verfolgen oder den Gesamtzusammenhang prüfen kannst.
+Der Starttext benennt Gegenstand, Haltung und Rahmen dieser Textsammlung. Darauf aufbauend ordnet diese Übersicht die einzelnen Beiträge den vier Themenbereichen und dem Glossar zu, damit du gezielt einsteigen, einzelne Fäden verfolgen oder den Gesamtzusammenhang prüfen kannst.
 
 ## **Lesepfade durch die Beiträge**
 
-**Der fortlaufende Weg.** Wer das Muster von seinen Voraussetzungen bis zu seinen Folgen nachvollziehen möchte, liest die Beiträge in ihrer Nummerierung von den Grundlagen über die Muster bis zu den Wirkungen und zieht das Glossar bei Bedarf heran.
+**Der fortlaufende Weg.** Wer das Muster von seinen Voraussetzungen bis zu seinen Folgen nachvollziehen möchte, liest die Beiträge in ihrer Nummerierung von den Grundlagen über die Muster und die Wirkungen bis zu den Alltagsfolgen und zieht das Glossar bei Bedarf heran.
 
-**Der thematische Einstieg.** Wer zuerst ein bestimmtes Phänomen klären möchte, wählt den passenden Bereich aus – etwa den religiösen Machtanspruch und die Etikettierung in den Grundlagen, die zwei Bühnen und die Rückkopplung in den Mustern oder Zersetzung, Traumatisierung und Verstummen in den Wirkungen.
+**Der thematische Einstieg.** Wer zuerst ein bestimmtes Phänomen klären möchte, wählt den passenden Bereich aus – etwa den religiösen Machtanspruch und die Etikettierung in den Grundlagen, die zwei Bühnen und die Rückkopplung in den Mustern, Zersetzung, Traumatisierung und Verstummen in den Wirkungen oder Hypervigilanz, Antizipationszwang und sekundäre Zuschreibungen in den Alltagsfolgen.
 
 **Der gezielte Rückgriff auf Begriffe.** Das Glossar bündelt zentrale Ausdrücke und theoretische Bezüge, sodass einzelne Begriffe beim Lesen rasch nachgeschlagen werden können.
 
@@ -27,6 +27,10 @@ Die Muster zeigen, wie Zuschreibungen im Alltag wirken, wie verdecktes Vorgehen 
 ### **Wirkungen**
 
 Die Wirkungen untersuchen den Zusammenbruch der Lebenswelt und die Nähe zur Zersetzung, die Entstehung verdeckter Traumatisierung aus Fehlschlüssen der Binnenlogik sowie das Stigma, den Sündenbockmechanismus und den Verlust der Sprechfähigkeit im religiösen und säkularen Raum.
+
+### **Alltagsfolgen**
+
+Die Alltagsfolgen richten den Blick auf das innere Erleben und den täglichen Vollzug: auf feinkörnige Störungen unterhalb der Schwelle, auf leere Eindrücke ohne Verankerung, auf Hypervigilanz und Antizipationszwang sowie auf die Umdeutung sichtbarer Schutzreaktionen in sekundäre Zuschreibungen.
 
 ### **Glossar**
 
