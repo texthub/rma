@@ -8,6 +8,10 @@ Ein herrschaftstheologisches Programm, nach dem Christen in sieben gesellschaftl
 
 Weiterlesen: [Wikipedia: Seven Mountain Mandate](https://en.wikipedia.org/wiki/Seven_Mountain_Mandate) (englisch)
 
+## **Antizipationszwang**
+
+Die anhaltende innere Nötigung, mögliche Störungen, Missverständnisse oder verdeckte Verschiebungen im Umfeld fortlaufend im Voraus mitzudenken und abzufedern. Er entsteht nach wiederholten, unangekündigten Reibungen und bindet Aufmerksamkeit, Zeit und kognitive Kapazität.
+
 ## **Auftrag (Lebensbestimmung)**
 
 Die Überzeugung, von Gott unmittelbar zum Kampf gegen das Böse gerufen zu sein. Steht dieser Auftrag über allem, verschieben sich die Maßstäbe, sodass Verschweigen, Täuschung oder Druck als gerechtfertigt erscheinen.
@@ -106,6 +110,12 @@ Der für die betroffene Person verschlossene Raum hinter der zugewandten Fassade
 
 Ein Vorgehen, das einem Menschen in der festen Überzeugung schadet, ihm damit zu helfen. Aus Sicht der Handelnden gilt der Eingriff allein dem vermeintlichen Dämon, während die gesundheitlichen und sozialen Folgen der Mensch trägt.
 
+## **Hypervigilanz**
+
+Eine anhaltend erhöhte Wachsamkeit, bei der die Umgebung fortlaufend auf kleinste Signale, Stimmungswechsel oder Unstimmigkeiten abgetastet wird. Sie löst sich nach wiederholten verdeckten Störungen vom einzelnen Anlass und bleibt auch in ruhigeren Phasen bestehen, weil verlässliche Entwarnungen ausbleiben.
+
+Weiterlesen: [Wikipedia: Hypervigilanz](https://de.wikipedia.org/wiki/Hypervigilanz)
+
 ## **Lebenswelt**
 
 Die vertraute Alltagsordnung mit ihren Orten, Dingen und Abläufen sowie jene Verlässlichkeit, auf die sich das tägliche Leben stützt. Wird diese Ordnung wiederholt gestört, schwindet das Gefühl von Sicherheit.
@@ -136,6 +146,12 @@ Eine von außen herangetragene Erwartung, die genau jenes Verhalten hervorbringt
 
 Weiterlesen: [Wikipedia: Selbsterfüllende Prophezeiung](https://de.wikipedia.org/wiki/Selbsterf%C3%BCllende_Prophezeiung)
 
+## **Sekundäre Abweichung (Sekundär-Etikettierung)**
+
+Ein Vorgang, bei dem die Abwehr-, Schutz- oder Anpassungsreaktionen einer Person auf eine äußere Zuschreibung von Unbeteiligten als eigenständige Eigenschaft der Person verbucht werden und eine neue Rollenfestlegung begründen. Geprägt hat den Begriff der Soziologe Edwin M. Lemert.
+
+Weiterlesen: [Wikipedia: Etikettierungsansatz](https://de.wikipedia.org/wiki/Etikettierungsansatz)
+
 ## **Shunning**
 
 Die gezielte soziale Ausgrenzung, Meidung und Abschottung einer Person innerhalb einer Gruppe oder eines sozialen Umfelds. In dämonisierenden und stark kontrollierenden Zusammenhängen gehört diese Ausgrenzung unmittelbar zur Logik einer Vorab-Festlegung, indem die markierte Person von Vertrauen, Gespräch und Zugehörigkeit abgeschnitten wird.
@@ -157,6 +173,12 @@ Die Übertragung einer religiösen Zuschreibung in weltliche Kategorien: Aus gei
 ## **Stigma**
 
 Eine Eigenschaft, die einen Menschen in seinen Beziehungen tief diskreditiert und seine Identität beschädigt. Die Zuschreibung „dämonisch“ bildet einen Grenzfall, weil sie ohne sichtbaren Anhaltspunkt auskommt und die Äußerungen der Person einer fremden Macht zurechnet. Grundlegend ist hierzu das Werk des Soziologen Erving Goffman.
+
+Weiterlesen: [Wikipedia: Stigmatisierung](https://de.wikipedia.org/wiki/Stigmatisierung)
+
+## **Stigma-Management**
+
+Der bewusste und fortlaufende Aufwand einer stigmatisierten oder markierten Person, Informationen, Auftreten und Gespräche so zu steuern, dass Abwertung und Fehlurteile im Kontakt abgefedert werden. Beschrieben hat diesen Vorgang der Soziologe Erving Goffman.
 
 Weiterlesen: [Wikipedia: Stigmatisierung](https://de.wikipedia.org/wiki/Stigmatisierung)
 
