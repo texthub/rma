@@ -14,6 +14,7 @@ Dieses Repository enthält strukturierte Arbeitstexte und Materialien. Diese REA
 
 * `grundlagen/` — Grundlegende Begriffe und Rahmenbedingungen.  
 * `muster/` — Wiederkehrende Muster und Dynamiken.  
-* `wirkungen/` — Beschriebene Folgen und Wirkungszusammenhänge.
+* `wirkungen/` — Beschriebene Folgen und Wirkungszusammenhänge.  
+* `alltagsfolgen/` — Innere Wahrnehmung, sekundäre Zuschreibungen und Verankerung im Alltag.
 
-Stand: 2026-12-13 23:16
+Stand: 2026-12-14 17:33
