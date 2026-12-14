@@ -122,6 +122,10 @@ Die vertraute Alltagsordnung mit ihren Orten, Dingen und Abläufen sowie jene Ve
 
 Weiterlesen: [Wikipedia: Lebenswelt](https://de.wikipedia.org/wiki/Lebenswelt)
 
+## **Leere Eindrücke**
+
+Unverankerte, belastende Eindrücke im Alltag, bei denen Betroffene spüren, dass im Umfeld etwas verschoben wird, ohne dies an einen greifbaren Auslöser binden oder durch einen klärenden Schritt abschließen zu können. Sie entstehen durch feinkörnige Störungen unterhalb der Wahrnehmungsschwelle und binden fortlaufend Aufmerksamkeit.
+
 ## **Looping Effect (Rückwirkung von Klassifikationen)**
 
 Ein Vorgang, bei dem soziale oder fachliche Einordnungen auf die so eingeordneten Menschen zurückwirken und deren Selbstverständnis, Gewohnheiten und Verhalten verändern, sodass die Zuschreibung in der gelebten Wirklichkeit verankert wird. Geprägt hat den Begriff der Wissenschaftsphilosoph Ian Hacking.
