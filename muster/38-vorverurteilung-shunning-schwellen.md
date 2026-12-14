@@ -30,7 +30,7 @@ Zugleich verschiebt sich diese Grenze in dem Maß, in dem sich Akteure oder Grup
 
 In seiner Geschlossenheit und Unwiderlegbarkeit weist ein solches Deutungsmuster eine auffällige Analogie zu den Kriterien auf, mit denen Karl Jaspers Wahnideen charakterisiert hat: eine unerschütterliche subjektive Gewissheit, eine Unkorrigierbarkeit durch Erfahrung oder Gegenargumente sowie eine inhaltliche Unmöglichkeit beziehungsweise Abwegigkeit der Annahme.
 
-Wichtig ist dabei die Ebenenunterscheidung: Dieser Vergleich pathologisiert nicht den betroffenen Menschen, sondern beschreibt die Struktur der Zuschreibung aufseiten der Handelnden. Während die betroffene Person in reale Konflikte, Ausgrenzungen und Belastungen verwickelt ist, hält die dämonisierende Deutung an ihrer Gewissheit fest, selbst wenn jeder objektive oder alltägliche Anhaltspunkt dagegen spricht.
+Wichtig ist dabei die Ebenenunterscheidung: Dieser Vergleich beschreibt allein die Struktur der Zuschreibung aufseiten der Handelnden, ohne den betroffenen Menschen zu pathologisieren. Während die betroffene Person in reale Konflikte, Ausgrenzungen und Belastungen verwickelt ist, hält die dämonisierende Deutung an ihrer Gewissheit fest, selbst wenn jeder objektive oder alltägliche Anhaltspunkt dagegen spricht.
 
 ## **Fazit**
 
