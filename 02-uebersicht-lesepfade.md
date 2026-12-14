@@ -10,7 +10,7 @@ Der Starttext benennt Gegenstand, Haltung und Rahmen dieser Textsammlung. Darauf
 
 **Der fortlaufende Weg.** Wer das Muster von seinen Voraussetzungen bis zu seinen Folgen nachvollziehen möchte, liest die Beiträge in ihrer Nummerierung von den Grundlagen über die Muster und die Wirkungen bis zu den Alltagsfolgen und zieht das Glossar bei Bedarf heran.
 
-**Der thematische Einstieg.** Wer zuerst ein bestimmtes Phänomen klären möchte, wählt den passenden Bereich aus – etwa den religiösen Machtanspruch und die Etikettierung in den Grundlagen, die zwei Bühnen und die Rückkopplung in den Mustern, Zersetzung, Traumatisierung und Verstummen in den Wirkungen oder Hypervigilanz, Antizipationszwang und sekundäre Zuschreibungen in den Alltagsfolgen.
+**Der thematische Einstieg.** Wer zuerst ein bestimmtes Phänomen klären möchte, wählt den passenden Bereich aus – etwa den religiösen Machtanspruch und die Etikettierung in den Grundlagen, die zwei Bühnen und die Rückkopplung in den Mustern, Zersetzung, Traumatisierung und Verstummen in den Wirkungen oder Hypervigilanz, sekundäre Zuschreibungen und Symptomverankerung in den Alltagsfolgen.
 
 **Der gezielte Rückgriff auf Begriffe.** Das Glossar bündelt zentrale Ausdrücke und theoretische Bezüge, sodass einzelne Begriffe beim Lesen rasch nachgeschlagen werden können.
 
@@ -30,7 +30,7 @@ Die Wirkungen untersuchen den Zusammenbruch der Lebenswelt und die Nähe zur Zer
 
 ### **Alltagsfolgen**
 
-Die Alltagsfolgen richten den Blick auf das innere Erleben und den täglichen Vollzug: auf feinkörnige Störungen unterhalb der Schwelle, auf leere Eindrücke ohne Verankerung, auf Hypervigilanz und Antizipationszwang sowie auf die Umdeutung sichtbarer Schutzreaktionen in sekundäre Zuschreibungen.
+Die Alltagsfolgen richten den Blick auf das innere Erleben und den täglichen Vollzug: auf feinkörnige Störungen unterhalb der Schwelle, auf leere Eindrücke ohne Verankerung, auf Hypervigilanz und Antizipationszwang, auf die Umdeutung sichtbarer Schutzreaktionen in sekundäre Zuschreibungen sowie auf manifeste Beschwerden, Behandlungsschleifen und die innere Verankerung fremder Deutungen.
 
 ### **Glossar**
 
