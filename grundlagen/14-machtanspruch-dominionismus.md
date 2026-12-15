@@ -82,7 +82,7 @@ Die Religionsfreiheit schützt auch den persönlichen Glauben an einen geistlich
 
 ## **Einordnung**
 
-In seinen einzelnen Bestandteilen ist ein religiöser Machtanspruch oft schwer zu erkennen. Ein persönlicher Glaubenseindruck, die Bestätigung durch andere, Schulungen, Gebet und Sorge um andere gehören für sich genommen zum gewöhnlichen religiösen Leben. Sichtbar wird der Machtanspruch erst an ihrem Zusammenspiel und an der Stellung, die er einem anderen Menschen zuweist: Über ihn wird im Hintergrund befunden und gehandelt, während sein eigenes Wissen, seine Zustimmung und sein Widerspruch im Deutungsrahmen der Beteiligten jede Geltung verlieren.
+In seinen einzelnen Bestandteilen ist ein religiöser Machtanspruch oft schwer zu erkennen. Ein persönlicher Glaubenseindruck, die Bestätigung durch andere, Schulungen, Gebet und Sorge um andere gehören für sich genommen zum gewöhnlichen religiösen Leben. Sichtbar wird der Machtanspruch erst an ihrem Zusammenspiel und an der Stellung, die er einem anderen Menschen zuweist: Über ihn wird im Hintergrund befunden und gehandelt, während sein eigenes Wissen, seine Zustimmung und sein Widerspruch im Deutungsrahmen der Beteiligten jede Geltung verlieren. Wie dieses Durchdringungsprogramm über säkulare Berufe und Einrichtungen in den Alltag hineinwirkt, untersucht der anschließende Beitrag *Change Agents und stille Umcodierung: Wie religiöse Machtansprüche in säkularen Berufen und Einrichtungen wirken*.
 
 ## **Zum Weiterlesen**
 
