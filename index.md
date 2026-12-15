@@ -16,7 +16,7 @@ Die Texte nehmen eine sozial- und gesellschaftspsychologische Perspektive ein un
 
 ## **Aufbau**
 
-Die Beiträge gliedern sich in vier Themenbereiche sowie ein abschließendes Glossar: **Grundlagen** klären die zentralen Begriffe, das religiöse Feld und den religiösen Machtanspruch; **Muster** zeigen, wie ein Verdacht wirkt, wie das Vorgehen verdeckt abläuft, wie sich die Zuschreibung selbst bestätigt und wie sie sich von Nachbarphänomenen abgrenzen lässt; **Wirkungen** behandeln den Zusammenbruch der Lebenswelt, verdeckte Traumatisierung und den Verlust der Sprechfähigkeit. **Alltagsfolgen** richten den Blick auf die innere Wahrnehmung und die Gestaltung des Alltags: auf Hypervigilanz und Antizipationszwang, auf die Umdeutung sichtbarer Schutzreaktionen in sekundäre Zuschreibungen sowie auf manifeste Beschwerden, Behandlungsschleifen und die Verankerung fremder Deutungen. Jeder Beitrag lässt sich eigenständig lesen, entfaltet seinen Zusammenhang jedoch am besten in der vorgesehenen Reihenfolge.
+Die Beiträge gliedern sich in vier Themenbereiche sowie ein abschließendes Glossar: **Grundlagen** klären die zentralen Begriffe, das religiöse Feld, den religiösen Machtanspruch und das Wirken von Change Agents in säkularen Einrichtungen; **Muster** zeigen, wie ein Verdacht wirkt, wie das Vorgehen verdeckt abläuft, wie sich die Zuschreibung selbst bestätigt und wie sie sich von Nachbarphänomenen abgrenzen lässt; **Wirkungen** behandeln den Zusammenbruch der Lebenswelt, verdeckte Traumatisierung und den Verlust der Sprechfähigkeit. **Alltagsfolgen** richten den Blick auf die innere Wahrnehmung und die Gestaltung des Alltags: auf Hypervigilanz und Antizipationszwang, auf die Umdeutung sichtbarer Schutzreaktionen in sekundäre Zuschreibungen sowie auf manifeste Beschwerden, Behandlungsschleifen und die Verankerung fremder Deutungen. Jeder Beitrag lässt sich eigenständig lesen, entfaltet seinen Zusammenhang jedoch am besten in der vorgesehenen Reihenfolge.
 
 ## **Hinweise**
 
@@ -26,7 +26,7 @@ Diese Textsammlung wird fortlaufend erweitert, und die einzelnen Beiträge ersch
 
 Tags: index religion machtanspruch nar
 
-2026-12-14
+2026-12-15
 
 menu: Start
 
