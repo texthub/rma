@@ -18,7 +18,7 @@ Der Starttext benennt Gegenstand, Haltung und Rahmen dieser Textsammlung. Darauf
 
 ### **Grundlagen**
 
-Die Grundlagen klären Ausgangslage, Begriffsbildung, das religiöse Feld und den religiösen Machtanspruch: Einführung in geistlichen Kampf, Befreiungsdienst und New Apostolic Reformation, Einordnung und Etikettierung sowie religiöser Machtanspruch und Verfügung über Menschen.
+Die Grundlagen klären Ausgangslage, Begriffsbildung, das religiöse Feld und den religiösen Machtanspruch: Einführung in geistlichen Kampf, Befreiungsdienst und New Apostolic Reformation, Einordnung und Etikettierung, religiöser Machtanspruch und Verfügung über Menschen sowie Change Agents und stille Umcodierung in säkularen Einrichtungen.
 
 ### **Muster**
 
@@ -44,7 +44,7 @@ Du kannst dieses Dokument jederzeit als Zwischenstation nutzen, um zwischen den 
 
 Tags: übersicht lesepfade index grundlagen muster wirkungen glossar
 
-2026-12-14
+2026-12-15
 
 menu: Übersicht
 
