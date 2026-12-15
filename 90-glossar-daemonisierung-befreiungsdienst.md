@@ -38,6 +38,10 @@ Christliche Strömungen, die mit dem unmittelbaren Wirken des Heiligen Geistes r
 
 Weiterlesen: [Wikipedia: Charismatische Bewegung](https://de.wikipedia.org/wiki/Charismatische_Bewegung)
 
+## **Change Agents (Veränderungsakteure)**
+
+Im Diskurs des Seven Mountain Mandate und der New Apostolic Reformation ein Leitbild für dezentrales Wirken in säkularen Berufen und Einrichtungen (etwa in Bildung, Sozialarbeit, Beratung, Recht, Medizin oder Verwaltung). Akteure nutzen reguläre Qualifikationen und fachliche Begriffe, während im Hintergrund eine geschlossene religiöse Orientierung wirksam bleiben kann.
+
 ## **Dämonisierung**
 
 Die Deutung eines Menschen oder eines Lebensbereichs als von bösen Mächten bestimmt, beeinflusst oder besetzt. Aus einem Verdacht oder einer inneren Eingebung erwächst so eine feste Überzeugung, unter der alles Weitere gelesen wird.
@@ -266,7 +270,7 @@ Eine Handlungsstruktur, bei der der Umgang mit der betroffenen Person auf einer 
 
 Tags: glossar nar dämonisierung befreiungsdienst
 
-2026-12-14
+2026-12-15
 
 menu: Glossar
 
